@@ -2,36 +2,46 @@
 
 <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_1.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_2.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_3.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_4.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_5.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_6.png" width="130">
 
-Build smarter workouts—anywhere. Workout Forge is an easy exercise plan generator and routine builder for all levels, from beginner to advanced. Whether you’re doing bodyweight exercises at home with no equipment, a dumbbell session, or full weight lifting at the gym, Workout Forge creates effective, personalized plans fast—so you can focus on getting fitter and stronger.
+Pick your equipment and how much time you have. Workout Forge builds a complete workout in seconds, at home with no equipment or at the gym with a full rack.
 
-Why lifters choose Workout Forge
-* Automatic workout generator: Create a tailored fitness plan in seconds based on your goals, time limit, and equipment (including no equipment).
-* Routine builder & editor: Customize sets, reps, and rest to craft the perfect weight-lifting routine or core day.
-* 250+ expert-selected exercises: Hand-picked by a personal trainer with 10+ years of experience, each with clear images and muscles worked.
-* Timer & stopwatch: Stay on pace with built-in tools for intervals, circuits, and rest.
-* Easy swaps: Instantly replace movements to match your preferences, space, and equipment.
-* iCloud sync: Save and access your favorite routines across devices.
+Every exercise was chosen by a personal trainer with over 10 years of experience, and each one shows clear images and the muscles it works.
 
-How it works
-1. Choose equipment: no equipment, bodyweight, bands, dumbbells, kettlebells, and more (including a full gym).
-2. Set time and focus: balanced, strength, muscle, or endurance.
-3. Generate your plan—then tweak, save, and repeat.
+WHAT YOU GET
+* Workout generator: a plan built around your goal, focus, time, and equipment
+* 250 exercises for every level, from beginner to advanced
+* Make it yours: change reps, swap any exercise, or swipe to shuffle in a new one
+* Favorites to keep the workouts you love at the top
+* Built-in rest timer and stopwatch
+* Filter exercises by body area and equipment
+* iCloud sync across your devices
+* Light and Dark Mode
 
-Perfect for
-* Home workouts with no equipment or minimal equipment
+HOW IT WORKS
+1. Choose your equipment: bodyweight, bands, dumbbells, kettlebells, or a full gym
+2. Pick your focus (upper body, lower body, or total body) and your goal (strength, muscle, endurance, or balanced)
+3. Set your time, from a quick 15 minutes to a full 45
+4. Generate, tweak, and go. Don't like it? Shake to regenerate.
+
+GREAT FOR
+* Home workouts with little or no equipment
 * Quick dumbbell and kettlebell sessions
-* Structured weight lifting programs
-* Targeted core and accessory days
+* Structured weight lifting at a full gym
+* Core and accessory days
 
-Download Workout Forge today and build a stronger routine—one effective workout at a time.
+Download Workout Forge and get your first workout in seconds.
 
 
 ## Apple App Store ID
 
 * [6476525255](https://apps.apple.com/us/app/workout-forge/id6476525255)
 
+## Built With
+
+* Xcode 27.0
+* Swift 6.4
+
 ## Built For
 
-* iPhone (requires iOS 17.0 or later)
-* iPad (requires iPadOS 17.0 or later)
-* Mac (requires macOS 14.0 or later and a Mac with Apple M1 chip or later)
+* iPhone (requires iOS 26.0 or later)
+* iPad (requires iPadOS 26.0 or later)
+* Mac (requires macOS 26.0 or later and a Mac with Apple M1 chip or later)
