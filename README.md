@@ -6,29 +6,32 @@ Pick your equipment and how much time you have. Workout Forge builds a complete 
 
 Every exercise was chosen by a personal trainer with over 10 years of experience, and each one shows clear images and the muscles it works.
 
-WHAT YOU GET
-* Workout generator: a plan built around your goal, focus, time, and equipment
-* 250 exercises for every level, from beginner to advanced
-* Make it yours: change reps, swap any exercise, or swipe to shuffle in a new one
-* Favorites to keep the workouts you love at the top
-* Built-in rest timer and stopwatch
-* Filter exercises by body area and equipment
-* iCloud sync across your devices
-* Light and Dark Mode
+## What You Get
 
-HOW IT WORKS
-1. Choose your equipment: bodyweight, bands, dumbbells, kettlebells, or a full gym
-2. Pick your focus (upper body, lower body, or total body) and your goal (strength, muscle, endurance, or balanced)
-3. Set your time, from a quick 15 minutes to a full 45
-4. Generate, tweak, and go. Don't like it? Shake to regenerate.
+- **Workout generator:** a plan built around your goal, focus, time, and equipment
+- **250 exercises** for every level, from beginner to advanced
+- **Make it yours:** change reps, swap any exercise, or swipe to shuffle in a new one
+- **Favorites** to keep the workouts you love at the top
+- **Rest timer and stopwatch** built in
+- **Exercise filters** by body area and equipment
+- **iCloud sync** across your devices
+- **Light and Dark Mode**
 
-GREAT FOR
-* Home workouts with little or no equipment
-* Quick dumbbell and kettlebell sessions
-* Structured weight lifting at a full gym
-* Core and accessory days
+## How It Works
 
-Download Workout Forge and get your first workout in seconds.
+1. **Choose your equipment:** bodyweight, bands, dumbbells, kettlebells, or a full gym
+2. **Pick your focus and goal:** upper, lower, or total body; strength, muscle, endurance, or balanced
+3. **Set your time,** from a quick 15 minutes to a full 45
+4. **Generate, tweak, and go.** Don't like it? Shake to regenerate.
+
+## Great For
+
+- Home workouts with little or no equipment
+- Quick dumbbell and kettlebell sessions
+- Structured weight lifting at a full gym
+- Core and accessory days
+
+**[Download Workout Forge on the App Store](https://apps.apple.com/us/app/workout-forge/id6476525255)** and get your first workout in seconds.
 
 
 ## Apple App Store ID
