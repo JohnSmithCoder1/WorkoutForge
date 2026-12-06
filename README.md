@@ -31,12 +31,9 @@ Every exercise was chosen by a personal trainer with over 10 years of experience
 - Structured weight lifting at a full gym
 - Core and accessory days
 
-**[Download Workout Forge on the App Store](https://apps.apple.com/us/app/workout-forge/id6476525255)** and get your first workout in seconds.
+Download Workout Forge and get your first workout in seconds.
 
-
-## Apple App Store ID
-
-* [6476525255](https://apps.apple.com/us/app/workout-forge/id6476525255)
+<a href="https://apps.apple.com/us/app/workout-forge/id6476525255"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="54"></a>
 
 ## Built With
 
