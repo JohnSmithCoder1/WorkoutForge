@@ -2,34 +2,27 @@
 
 <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_1.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_2.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_3.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_4.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_5.png" width="130"> <img src="https://github.com/JohnSmithCoder1/WorkoutForge/blob/main/Screenshots/screenshot_6.png" width="130">
 
-Pick your equipment and how much time you have. Workout Forge builds a complete workout in seconds, at home with no equipment or at the gym with a full rack.
+**Generate a workout for your gear and your time, then log every set.**
 
-Every exercise was chosen by a personal trainer with over 10 years of experience, and each one shows clear images and the muscles it works.
+Pick your equipment and how much time you have. Workout Forge builds a complete workout in seconds, at home with no equipment or at the gym with a full rack. Then log every set and watch your strength grow.
 
-## What You Get
+## Features
 
-- **Workout generator:** a plan built around your goal, focus, time, and equipment
-- **250 exercises** for every level, from beginner to advanced
-- **Make it yours:** change reps, swap any exercise, or swipe to shuffle in a new one
-- **Favorites** to keep the workouts you love at the top
-- **Rest timer and stopwatch** built in
-- **Exercise filters** by body area and equipment
-- **iCloud sync** across your devices
-- **Light and Dark Mode**
+### Generate
+- Workouts built around your **equipment, goal, focus, and time**
+- **250 exercises**, from beginner to advanced
+- Swap any exercise, change reps, or shake to regenerate
 
-## How It Works
+### Log and Track
+- Record weight and reps, with **last time's numbers** beside each set
+- **Rest timer on the Lock Screen and in the Dynamic Island**: log your next set without opening the app
+- **Personal records** and a progress chart for every exercise
+- A history of every workout, ready to repeat
 
-1. **Choose your equipment:** bodyweight, bands, dumbbells, kettlebells, or a full gym
-2. **Pick your focus and goal:** upper, lower, or total body; strength, muscle, endurance, or balanced
-3. **Set your time,** from a quick 15 minutes to a full 45
-4. **Generate, tweak, and go.** Don't like it? Shake to regenerate.
-
-## Great For
-
-- Home workouts with little or no equipment
-- Quick dumbbell and kettlebell sessions
-- Structured weight lifting at a full gym
-- Core and accessory days
+### Also Included
+- Share workouts with friends
+- Favorites, timer, and stopwatch
+- iCloud sync across your devices
 
 Download Workout Forge and get your first workout in seconds.
 
